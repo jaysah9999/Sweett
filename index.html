@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Holi 🌈</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(-45deg, red, black, purple, skyblue);
+      background-size: 400% 400%;
+      animation: bg 10s ease infinite;
+    }
+
+    @keyframes bg {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      background: rgba(255,255,255,0.2);
+      padding: 40px;
+      border-radius: 25px;
+      color: white;
+      text-align: center;
+      backdrop-filter: blur(15px);
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    #lyrics {
+      font-size: 22px;
+      min-height: 30px;
+      border-right: 2px solid white;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🎵 AUDIO ELEMENT -->
+  <audio id="bgMusic" loop>
+    <source src="video_20260302_211020_edit.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>🌈 Happy Holi 💖</h1>
+    <div id="lyrics"></div>
+    <button onclick="toggleMusic()">🔊 Play / Pause Music</button>
+  </div>
+
+  <!-- LINK AUDIO FILE -->
+  <script src="audio.js"></script>
+
+</body>
+</html>
